@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.12), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(217, 119, 6, 0.12), transparent 25%),
+    #f5f1e8;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading tracking-tight text-ink;
+  }
+
+  p {
+    @apply text-muted;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply w-full rounded-2xl border border-ink/10 bg-white/90 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-muted/70 focus:border-accent focus:ring-2 focus:ring-accent/20;
+  }
+
+  button {
+    @apply transition;
+  }
+}
+
+@layer components {
+  .primary-button {
+    @apply inline-flex items-center justify-center rounded-2xl bg-accent px-5 py-3 text-sm font-semibold text-white shadow-soft hover:bg-accentDark;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center rounded-2xl border border-ink/10 bg-white/80 px-5 py-3 text-sm font-semibold text-ink hover:bg-white;
+  }
+
+  .surface-card {
+    @apply rounded-[28px] border border-white/60 bg-card/90 shadow-soft backdrop-blur;
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+client/.next/
+client/node_modules/
+server/node_modules/
+server/.env
+client/.env.local
+npm-debug.log*
