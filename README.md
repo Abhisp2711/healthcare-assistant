@@ -135,8 +135,8 @@ Frontend runs at `http://localhost:3000`
 
 ```json
 {
-  "name": "Amit Sharma",
-  "email": "amit@example.com",
+  "name": "Abhishek kumar singh",
+  "email": "abhi@example.com",
   "password": "123456"
 }
 ```
@@ -147,7 +147,7 @@ Frontend runs at `http://localhost:3000`
 
 ```json
 {
-  "email": "amit@example.com",
+  "email": "abhi@example.com",
   "otp": "123456"
 }
 ```
@@ -158,7 +158,7 @@ Frontend runs at `http://localhost:3000`
 
 ```json
 {
-  "email": "amit@example.com",
+  "email": "abhi@example.com",
   "password": "123456"
 }
 ```
